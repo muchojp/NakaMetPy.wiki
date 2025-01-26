@@ -1,5 +1,25 @@
-Welcome to the NakaMetPy wiki!
+# はじめに
+このNotebookは``NakaMetPy``の利用方法をまとめたwikiです。
+
+## 実行環境
+本wikiに記載しているソースを実行するには、NakaMetPyの依存関係以外のパッケージが必要な場合があります。例えば、このJupyter Notebookを実行するには、pipでライブラリ管理をしている場合、
+```bash
+$ pip install notebook ipykernel japanize_matplotlib
+```
+が必要です。また、Matplotlibのラベルを日本語にするには
+```bash
+$ pip install japanize_matplotlib
+```
+が必要です。必要に応じて各自パッケージをインストールして下さい。
 
 
+## wikiの構成
+wikiは``NakaMetPy``の各パッケージについて記載していきます。2025年1月時点で作成予定のwikiは以下です。
+- bufr
+- cmaps
+- util
 
-あああ
+需要があれば、他のパッケージについても記載します。
+
+
+## 各ページリンク
