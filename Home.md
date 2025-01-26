@@ -1,5 +1,5 @@
 # はじめに
-このNotebookは``NakaMetPy``の利用方法をまとめたwikiです。
+このwikiに``NakaMetPy``の利用方法をまとめます。
 
 ## 実行環境
 本wikiに記載しているソースを実行するには、NakaMetPyの依存関係以外のパッケージが必要な場合があります。例えば、このJupyter Notebookを実行するには、pipでライブラリ管理をしている場合、
