@@ -2,7 +2,12 @@
 このwikiに``NakaMetPy``の利用方法をまとめます。
 
 ## 実行環境
-本wikiに記載しているソースを実行するには、NakaMetPyの依存関係以外のパッケージが必要な場合があります。例えば、このJupyter Notebookを実行するには、pipでライブラリ管理をしている場合、
+本wikiに記載しているソースを実行するには、本リポジトリをcloneする必要があります。
+```bash
+$ git clone https://github.com/muchojp/NakaMetPy.git
+```
+
+またNakaMetPyの依存関係以外のパッケージが必要な場合があります。例えば、このJupyter Notebookを実行するには、pipでライブラリ管理をしている場合、
 ```bash
 $ pip install notebook ipykernel japanize_matplotlib
 ```
