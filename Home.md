@@ -37,3 +37,4 @@ wikiは``NakaMetPy``の各パッケージについて記載していきます。
 
 
 ## 各ページリンク
+[util](https://github.com/muchojp/NakaMetPy/blob/wiki/wiki/util.ipynb)
