@@ -37,4 +37,6 @@ wikiは``NakaMetPy``の各パッケージについて記載していきます。
 
 
 ## 各ページリンク
+- [aviation](https://github.com/muchojp/NakaMetPy/blob/wiki/wiki/aviation.ipynb)
+- [bufr](https://github.com/muchojp/NakaMetPy/blob/wiki/wiki/buft.ipynb)
 - [util](https://github.com/muchojp/NakaMetPy/blob/wiki/wiki/util.ipynb)
